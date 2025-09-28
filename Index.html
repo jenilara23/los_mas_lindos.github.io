@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Angela, Jeny, Ruben, Wilfran, Isac">
+    <meta name="description" content="Primera pagina web basica">
+    <meta name="keywords" content="html, css, java">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+    <title>Mas problemas que poemas</title>
+
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/8832/8832880.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="css/styles.css">
+
+    </head>
+
+<body>
+
+    <h1>Bienvenido a Aventuras entre letras </h1>
+
+    <h2 style="font-family: Arial, sans-serif;">Nuevas Adquisiciones</h2>
+    
+    <hr>
+
+    <div>
+        <p>
+            Explora nuestro extenso catálogo de libros. Encuentra tu próxima lectura favorita en las categorías de ficción, ciencia, historia y más.
+        </p>
+
+        <h3>Nuestras Secciones Destacadas</h3>
+        <ul>
+            <li>Ciencia Ficción</li>
+            <li>Novela Histórica</li>
+            <li>Programación y Tecnología</li>
+        </ul>
+
+        <h3>Pasos para Registrarte </h3>
+        <ol>
+            <li><a href="#registro">Completa el formulario de registro.</a></li> <li>Verifica tu correo electrónico.</li>
+            <li>¡Empieza a leer!</li>
+        </ol>
+
+        <h3>Catálogo Rápido</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Género</th>
+                    <th>Existencia</th>
+                    <th>Portada</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Indigno de ser humano</td>
+                    <td> Osamu Dazai</td>
+                    <td>Historia corta</td>
+                    <td>10</td>
+                    <td></td> <!-- Aqui agregar la imagen de la portada del libro  -->
+                </tr>
+                <tr>
+                    <td>Crimen y castigo</td>
+                    <td>Fiódor Dostoyevski</td>
+                    <td>Novela</td>
+                    <td>5</td>
+                    <td></td> <!-- Aqui tambien agregar la otra portada-->
+                </tr>
+            </tbody>
+        </table>
+        
+        <hr>
+
+        <h2>Nuestra Portada del Mes</h2>
+            <img src="https://images.cdn2.buscalibre.com/fit-in/360x360/ab/f5/abf5ee57821882abcef8ab4e373d1f88.jpg" alt="Portada del libro del mes" width="200" height="300">
+        </a>
+        <br>
+        
+        <h2>Audiolibro Destacado</h2>
+        <audio controls>
+            <source src="audio_fragmento.mp3" type="audio/mpeg"> <!-- agegar un audiolibro akii-->
+            Tu navegador no soporta el elemento de audio.
+        </audio>
+        
+        <h2>Reseña en Video</h2>
+        <video width="400" height="225" controls>
+            <source src="" type="video/mp4"> <!-- aqui un video de una reseña de un libro-->
+            Tu navegador no soporta el elemento de video.
+        </video>
+
+        <hr>
+        
+        <div id="registro">
+            <h2>Formulario de Registro de Usuario</h2>
+            <form action="/enviar-registro" method="POST">
+                
+                <label for="nombre">Nombre Completo:</label><br>
+                <input type="text" id="nombre" name="nombre_usuario" required><br><br>
+
+                <label for="email">Correo Electrónico:</label><br>
+                <input type="email" id="email" name="correo_electronico" required><br><br>
+
+                <label for="interes">Área de Interés Principal:</label><br>
+                <select id="interes" name="area_interes">
+                    <option value="ficcion">Ficción</option>
+                    <option value="ciencia">Ciencia</option>
+                    <option value="arte">Arte</option>
+                    <option value="otro">Otro</option>
+                </select><br><br>
+
+                <p>¿Deseas recibir nuestro boletín semanal?</p>
+                <input type="radio" id="si_boletin" name="boletin" value="si" checked>
+                <label for="si_boletin">Sí</label><br>
+                <input type="radio" id="no_boletin" name="boletin" value="no">
+                <label for="no_boletin">No</label><br><br>
+
+                <p>Métodos de Contacto Preferidos:</p>
+                <input type="checkbox" id="email_contacto" name="contacto_email" value="email">
+                <label for="email_contacto">Correo Electrónico</label><br>
+                <input type="checkbox" id="whatsapp_contacto" name="contacto_whatsapp" value="whatsapp">
+                <label for="whatsapp_contacto">WhatsApp</label><br><br>
+
+                <input type="submit" value="Enviar Registro" class="boton_send">
+
+                <input type="reset" value="Limpiar Formulario" class="boton_reset">
+
+            </form>
+        </div>
+    </div>
+    
+    <hr>
+    
+    <footer>
+        <p>
+            &copy; 2025 Librería Digital. Desarrollado por Los mas lindos
+        </p>
+    </footer>
+
+</body>
+</html>
